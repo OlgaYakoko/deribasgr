@@ -1,0 +1,25 @@
+# DeRibas Group
+
+DeRibas Group is a global market intelligence and competitive research firm.
+
+We provide:
+- Competitive Intelligence
+- Market Intelligence
+- Strategic Research
+- Primary Industry Interviews
+
+Industries:
+- Technology
+- Healthcare
+- Financial Services
+- Industrial Manufacturing
+
+Website:
+https://yourdomain.com
+
+Pages:
+/about
+/services
+/industries
+/case-studies
+/contact
